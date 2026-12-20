@@ -18,13 +18,13 @@ parameters:
 		# Baseline
 
 		-
-			rawMessage: 'Parameter #1 $errors of method Forrest79\PhpCsIgnores\File::setErrors() expects array<int, array<int, list<array<string, mixed>>>>, array<non-empty-array<non-empty-list<non-empty-array<mixed>>>> given.'
+			rawMessage: 'Parameter #1 $errors of method Forrest79\PhpCsIgnores\File::setErrors() expects array<int, array<int, list<array<string, mixed>>>>, array<non-empty-array<non-empty-list<non-empty-array<mixed, mixed>>>> given.'
 			identifier: argument.type
 			count: 1
 			path: src/File.php
 
 		-
-			rawMessage: 'Parameter #1 $warnings of method Forrest79\PhpCsIgnores\File::setWarnings() expects array<int, array<int, list<array<string, mixed>>>>, array<non-empty-array<list<non-empty-array<mixed>>>> given.'
+			rawMessage: 'Parameter #1 $warnings of method Forrest79\PhpCsIgnores\File::setWarnings() expects array<int, array<int, list<array<string, mixed>>>>, array<non-empty-array<non-empty-list<non-empty-array<mixed>>>> given.'
 			identifier: argument.type
 			count: 1
 			path: src/File.php
